@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>YouTube Anasayfa</title>
+    <!-- Bootstrap 4 CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+      body {
+        background-color: #f9f9f9;
+      }
+      .sidebar {
+        width: 220px;
+        position: fixed;
+        top: 56px; /* navbar yüksekliği */
+        left: 0;
+        bottom: 0;
+        background: #fff;
+        border-right: 1px solid #ddd;
+        padding-top: 1rem;
+      }
+      .content {
+        margin-left: 220px;
+        padding: 1rem;
+        margin-top: 56px;
+      }
+      .category-bar {
+        overflow-x: auto;
+        white-space: nowrap;
+        border-bottom: 1px solid #ddd;
+        padding: 0.5rem 0;
+        margin-bottom: 1rem;
+      }
+      .category-bar .btn {
+        margin-right: 0.5rem;
+      }
+      .video-card {
+        display: flex;
+        flex-direction: column;
+      }
+      .video-info {
+        display: flex;
+        margin-top: 0.5rem;
+      }
+      .channel-img {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        margin-right: 0.75rem;
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom fixed-top">
+      <a class="navbar-brand" href="#">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" height="25" alt="YouTube">
+      </a>
+      <!-- Arama Kutusu -->
+      <form class="form-inline mx-auto" style="width: 50%;">
+        <input class="form-control w-75" type="search" placeholder="Ara">
+        <button class="btn btn-outline-secondary ml-2" type="submit">Ara</button>
+      </form>
+      <!-- Profil -->
+      <button class="btn btn-light">👤</button>
+    </nav>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <ul class="nav flex-column">
+        <li class="nav-item"><a class="nav-link" href="#">🏠 Ana Sayfa</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">🔥 Trendler</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">📺 Abonelikler</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">📚 Kitaplık</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">🕒 Geçmiş</a></li>
+      </ul>
+    </div>
+
+    <!-- İçerik -->
+    <div class="content">
+
+      <!-- Kategoriler -->
+      <div class="category-bar d-flex">
+        <button class="btn btn-sm btn-dark">Tümü</button>
+        <button class="btn btn-sm btn-outline-secondary">Müzik</button>
+        <button class="btn btn-sm btn-outline-secondary">Oyun</button>
+        <button class="btn btn-sm btn-outline-secondary">Haber</button>
+        <button class="btn btn-sm btn-outline-secondary">Canlı</button>
+        <button class="btn btn-sm btn-outline-secondary">Spor</button>
+        <button class="btn btn-sm btn-outline-secondary">Teknoloji</button>
+        <button class="btn btn-sm btn-outline-secondary">Eğitim</button>
+      </div>
+
+      <!-- Video Grid -->
+      <div class="row">
+
+        <!-- Video Kartı -->
+        <div class="col-md-4 mb-4">
+          <div class="video-card">
+            <img src="https://i.ytimg.com/vi/ScMzIvxBSi4/hqdefault.jpg" class="img-fluid rounded" alt="video">
+            <div class="video-info">
+              <img src="https://yt3.ggpht.com/ytc/AKedOLR0_dummy_channel=s88" class="channel-img" alt="kanal">
+              <div>
+                <h6 class="mb-1">Müzik Videosu</h6>
+                <p class="mb-0 text-muted small">Müzik Kanalı</p>
+                <p class="mb-0 text-muted small">1,2 Mn görüntüleme • 2 gün önce</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video Kartı -->
+        <div class="col-md-4 mb-4">
+          <div class="video-card">
+            <img src="https://i.ytimg.com/vi/ysz5S6PUM-U/hqdefault.jpg" class="img-fluid rounded" alt="video">
+            <div class="video-info">
+              <img src="https://yt3.ggpht.com/ytc/AKedOLR1_dummy_channel=s88" class="channel-img" alt="kanal">
+              <div>
+                <h6 class="mb-1">Oyun Videosu</h6>
+                <p class="mb-0 text-muted small">Oyun Kanalı</p>
+                <p class="mb-0 text-muted small">500 B görüntüleme • 1 hafta önce</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video Kartı -->
+        <div class="col-md-4 mb-4">
+          <div class="video-card">
+            <img src="https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg" class="img-fluid rounded" alt="video">
+            <div class="video-info">
+              <img src="https://yt3.ggpht.com/ytc/AKedOLR2_dummy_channel=s88" class="channel-img" alt="kanal">
+              <div>
+                <h6 class="mb-1">Teknoloji Videosu</h6>
+                <p class="mb-0 text-muted small">Tekno Kanal</p>
+                <p class="mb-0 text-muted small">2 Mn görüntüleme • 3 hafta önce</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </body>
+</html>
